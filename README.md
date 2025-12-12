@@ -10,6 +10,10 @@ This project implements a U-Net model for segmenting Nuchal Translucency (NT) in
 - `predict.py`: Script to run inference on new images and save the resulting masks.
 - `metrics.py`: Custom metrics and loss functions (Dice Coefficient, IoU, Combo Loss).
 
+## Dataset
+
+The dataset used for training this model can be found here: [Mendeley Data - Nuchal Translucency Dataset](https://data.mendeley.com/datasets/)
+
 ## Usage
 
 ### Training
