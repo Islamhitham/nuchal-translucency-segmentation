@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+*.png
+*.jpg
+*.jpeg
+data/
+datasets/
+mask_and_images/
+
+# Models
+*.h5
+*.keras
+*.weights
+checkpoints/
+
+# Virtual Environment
+env/
+venv/
+.env
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+wandb/
